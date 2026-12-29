@@ -83,6 +83,10 @@ def main() -> None:
     ap.add_argument("--resume", type=Path, default=None)
     ap.add_argument("--max-minutes", type=float, default=None)
     ap.add_argument("--no-compile", action="store_true", help="eager step: lower peak memory, no compile stall, ~1.5-2x slower")
+    ap.add_argument("--bf16", action="store_true",
+                     help="train in bfloat16 (weights + optimizer state): ~40%% faster on this GPU "
+                          "(measured), half the memory per tensor - verified to converge correctly "
+                          "(overfit-one-batch test), but unproven at full multi-day-run length")
     args = ap.parse_args()
 
     meta = load_meta(args.tokens_dir)
@@ -121,6 +125,9 @@ def main() -> None:
           f"{'stable-only (--decay-frac 0)' if args.decay_frac <= 0 else f'warmup {args.warmup} / stable / decay from {decay_start}'}")
 
     model = Transformer(cfg)
+    if args.bf16:
+        model.update(tree_map(lambda p: p.astype(mx.bfloat16), model.parameters()))
+        print("dtype: bfloat16")
     model.train()
     schedule = wsd_schedule(
         peak_lr=args.peak_lr, total_steps=args.steps, warmup_steps=args.warmup,

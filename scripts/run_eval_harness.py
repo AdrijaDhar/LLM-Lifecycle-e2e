@@ -48,6 +48,8 @@ def main() -> None:
     ap.add_argument("--limit", type=float, default=None, help="cap examples per task (int count, or float 0-1 fraction)")
     ap.add_argument("--max-length", type=int, default=1024)
     ap.add_argument("--out", type=Path, default=None)
+    ap.add_argument("--allow-code-exec", action="store_true",
+                     help="required for humaneval: executes model-generated code locally (unsandboxed subprocess)")
     args = ap.parse_args()
 
     st = json.loads((args.ckpt / "state.json").read_text())
@@ -68,7 +70,7 @@ def main() -> None:
 
     results = evaluator.simple_evaluate(
         model=lm, tasks=tasks, num_fewshot=args.num_fewshot, limit=args.limit,
-        bootstrap_iters=1000, random_seed=0, numpy_random_seed=0,
+        bootstrap_iters=1000, confirm_run_unsafe_code=args.allow_code_exec, random_seed=0, numpy_random_seed=0,
     )
 
     print("\n" + make_table(results))

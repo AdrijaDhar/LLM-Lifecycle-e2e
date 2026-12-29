@@ -10,14 +10,14 @@ every stage measured, every checkpoint real.
 ## Results
 
 Standardized eval ([lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness),
-5-shot, full test sets — not our own eval code):
+5-shot, not our own eval code; ARC and HellaSwag on full test sets, GSM8K on a 200-example subset):
 
 | Task | Forge 135M (1.6B tokens, one Mac) | nanochat d20 (11.2B tokens, 8×H100) |
 |---|---|---|
 | ARC-Easy | **0.4655** | 0.3876 |
 | ARC-Challenge (norm) | 0.2415 | 0.2807 |
 | HellaSwag (norm) | 0.2849 | — |
-| GSM8K (base model, 5-shot) | 1.5% | — |
+| GSM8K (base model, 5-shot, 200-example subset) | 1.5% | — |
 
 ARC-Easy beats a reference model trained on 7× more data across an 8×H100
 node. ARC-Challenge and HellaSwag land where a 125M model at this data scale
