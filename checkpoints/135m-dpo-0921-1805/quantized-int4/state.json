@@ -1,0 +1,10 @@
+{
+  "step": 1500,
+  "preset": "135m",
+  "loss": 0.6465224385261535,
+  "accuracy": 0.5875,
+  "margin": 0.16044571846723557,
+  "quantized": true,
+  "bits": 4,
+  "group_size": 64
+}

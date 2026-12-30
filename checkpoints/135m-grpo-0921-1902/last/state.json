@@ -1,0 +1,5 @@
+{
+  "step": 300,
+  "preset": "135m",
+  "eval_accuracy": 0.05
+}

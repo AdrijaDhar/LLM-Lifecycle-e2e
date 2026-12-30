@@ -2,8 +2,10 @@
 __pycache__/
 *.pyc
 /data/
-/checkpoints/
+*.safetensors
 *.jsonl
+!/checkpoints/**/log.jsonl
 *.bin
-*.log
 docs/
+/.kaggle-build/
+.DS_Store

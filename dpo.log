@@ -1,0 +1,170 @@
+run: checkpoints/135m-dpo-0921-1805
+sft base: checkpoints/135m-sft-0920-1142/last (val loss 1.7018293142318726)
+dpo data: 22,897 train pairs, 1,535 val pairs, max_len=768
+step     0 | loss 0.693 (ema 0.693) | acc 0.00 | margin +0.000 | lr 1.7e-07 | |g| 17.54 | 2.9 pairs/s
+step    10 | loss 0.695 (ema 0.693) | acc 0.25 | margin -0.003 | lr 1.8e-06 | |g| 23.90 | 3.0 pairs/s
+step    20 | loss 0.695 (ema 0.693) | acc 0.25 | margin -0.004 | lr 3.4e-06 | |g| 9.25 | 3.0 pairs/s
+step    30 | loss 0.695 (ema 0.692) | acc 0.50 | margin -0.003 | lr 5.0e-06 | |g| 16.62 | 3.0 pairs/s
+step    40 | loss 0.690 (ema 0.692) | acc 0.50 | margin +0.007 | lr 5.0e-06 | |g| 20.49 | 2.9 pairs/s
+step    50 | loss 0.671 (ema 0.689) | acc 0.50 | margin +0.046 | lr 5.0e-06 | |g| 16.77 | 2.9 pairs/s
+step    60 | loss 0.708 (ema 0.685) | acc 0.25 | margin -0.028 | lr 5.0e-06 | |g| 17.62 | 2.9 pairs/s
+step    70 | loss 0.705 (ema 0.684) | acc 0.00 | margin -0.024 | lr 5.0e-06 | |g| 12.79 | 2.9 pairs/s
+step    80 | loss 0.675 (ema 0.685) | acc 0.75 | margin +0.037 | lr 5.0e-06 | |g| 13.14 | 2.9 pairs/s
+step    90 | loss 0.665 (ema 0.678) | acc 0.75 | margin +0.058 | lr 5.0e-06 | |g| 21.00 | 2.9 pairs/s
+step   100 | loss 0.648 (ema 0.678) | acc 0.50 | margin +0.098 | lr 5.0e-06 | |g| 16.10 | 2.9 pairs/s
+  >>> step 100: val loss 0.683  acc 0.56  margin +0.023
+step   110 | loss 0.654 (ema 0.687) | acc 0.75 | margin +0.088 | lr 5.0e-06 | |g| 15.36 | 2.7 pairs/s
+step   120 | loss 0.673 (ema 0.679) | acc 0.75 | margin +0.043 | lr 5.0e-06 | |g| 13.71 | 2.7 pairs/s
+step   130 | loss 0.701 (ema 0.679) | acc 0.25 | margin -0.014 | lr 5.0e-06 | |g| 14.37 | 2.7 pairs/s
+step   140 | loss 0.708 (ema 0.689) | acc 0.25 | margin -0.030 | lr 5.0e-06 | |g| 20.84 | 2.7 pairs/s
+step   150 | loss 0.701 (ema 0.680) | acc 0.50 | margin -0.015 | lr 5.0e-06 | |g| 14.82 | 2.7 pairs/s
+step   160 | loss 0.644 (ema 0.674) | acc 0.75 | margin +0.104 | lr 5.0e-06 | |g| 14.25 | 2.7 pairs/s
+step   170 | loss 0.682 (ema 0.682) | acc 0.75 | margin +0.031 | lr 5.0e-06 | |g| 18.71 | 2.7 pairs/s
+step   180 | loss 0.633 (ema 0.656) | acc 0.75 | margin +0.127 | lr 5.0e-06 | |g| 15.97 | 2.7 pairs/s
+step   190 | loss 0.665 (ema 0.652) | acc 0.75 | margin +0.063 | lr 5.0e-06 | |g| 12.75 | 2.7 pairs/s
+step   200 | loss 0.761 (ema 0.662) | acc 0.50 | margin -0.113 | lr 5.0e-06 | |g| 18.23 | 2.6 pairs/s
+  >>> step 200: val loss 0.679  acc 0.56  margin +0.040
+step   210 | loss 0.662 (ema 0.657) | acc 0.75 | margin +0.069 | lr 5.0e-06 | |g| 19.27 | 2.5 pairs/s
+step   220 | loss 0.548 (ema 0.643) | acc 1.00 | margin +0.346 | lr 5.0e-06 | |g| 13.25 | 2.5 pairs/s
+step   230 | loss 0.667 (ema 0.666) | acc 0.75 | margin +0.055 | lr 5.0e-06 | |g| 16.41 | 2.5 pairs/s
+step   240 | loss 0.662 (ema 0.681) | acc 0.50 | margin +0.082 | lr 5.0e-06 | |g| 16.02 | 2.5 pairs/s
+step   250 | loss 0.765 (ema 0.680) | acc 0.75 | margin -0.109 | lr 5.0e-06 | |g| 15.37 | 2.5 pairs/s
+step   260 | loss 0.687 (ema 0.673) | acc 0.25 | margin +0.025 | lr 5.0e-06 | |g| 17.05 | 2.5 pairs/s
+step   270 | loss 0.511 (ema 0.649) | acc 0.75 | margin +0.455 | lr 5.0e-06 | |g| 14.24 | 2.5 pairs/s
+step   280 | loss 0.634 (ema 0.653) | acc 0.75 | margin +0.130 | lr 5.0e-06 | |g| 15.28 | 2.5 pairs/s
+step   290 | loss 0.667 (ema 0.630) | acc 0.75 | margin +0.056 | lr 5.0e-06 | |g| 9.28 | 2.5 pairs/s
+step   300 | loss 0.698 (ema 0.681) | acc 0.25 | margin +0.003 | lr 5.0e-06 | |g| 16.14 | 2.5 pairs/s
+  >>> step 300: val loss 0.682  acc 0.56  margin +0.047
+step   310 | loss 0.460 (ema 0.636) | acc 1.00 | margin +0.567 | lr 5.0e-06 | |g| 14.39 | 2.4 pairs/s
+step   320 | loss 0.711 (ema 0.683) | acc 0.50 | margin -0.032 | lr 5.0e-06 | |g| 14.04 | 2.4 pairs/s
+step   330 | loss 0.665 (ema 0.673) | acc 0.50 | margin +0.091 | lr 5.0e-06 | |g| 19.45 | 2.4 pairs/s
+step   340 | loss 0.740 (ema 0.687) | acc 0.50 | margin -0.088 | lr 5.0e-06 | |g| 16.82 | 2.4 pairs/s
+step   350 | loss 0.637 (ema 0.675) | acc 1.00 | margin +0.126 | lr 5.0e-06 | |g| 14.43 | 2.4 pairs/s
+step   360 | loss 0.711 (ema 0.682) | acc 0.25 | margin -0.009 | lr 5.0e-06 | |g| 16.75 | 2.4 pairs/s
+step   370 | loss 0.624 (ema 0.687) | acc 0.50 | margin +0.168 | lr 5.0e-06 | |g| 11.22 | 2.4 pairs/s
+step   380 | loss 0.606 (ema 0.667) | acc 0.75 | margin +0.215 | lr 4.9e-06 | |g| 19.30 | 2.4 pairs/s
+step   390 | loss 0.678 (ema 0.636) | acc 0.50 | margin +0.039 | lr 4.9e-06 | |g| 15.08 | 2.4 pairs/s
+step   400 | loss 0.664 (ema 0.645) | acc 0.25 | margin +0.156 | lr 4.9e-06 | |g| 18.63 | 2.4 pairs/s
+  >>> step 400: val loss 0.672  acc 0.55  margin +0.070
+step   410 | loss 0.561 (ema 0.641) | acc 0.75 | margin +0.419 | lr 4.9e-06 | |g| 10.32 | 2.4 pairs/s
+step   420 | loss 0.771 (ema 0.644) | acc 0.00 | margin -0.149 | lr 4.9e-06 | |g| 16.59 | 2.4 pairs/s
+step   430 | loss 0.580 (ema 0.640) | acc 0.75 | margin +0.249 | lr 4.9e-06 | |g| 13.62 | 2.4 pairs/s
+step   440 | loss 0.682 (ema 0.643) | acc 0.25 | margin +0.073 | lr 4.8e-06 | |g| 15.99 | 2.4 pairs/s
+step   450 | loss 0.519 (ema 0.652) | acc 1.00 | margin +0.393 | lr 4.8e-06 | |g| 15.68 | 2.4 pairs/s
+step   460 | loss 0.550 (ema 0.629) | acc 1.00 | margin +0.331 | lr 4.8e-06 | |g| 13.43 | 2.4 pairs/s
+step   470 | loss 0.547 (ema 0.624) | acc 0.75 | margin +0.425 | lr 4.8e-06 | |g| 13.96 | 2.4 pairs/s
+step   480 | loss 0.595 (ema 0.642) | acc 0.75 | margin +0.235 | lr 4.7e-06 | |g| 11.63 | 2.4 pairs/s
+step   490 | loss 0.672 (ema 0.647) | acc 0.50 | margin +0.046 | lr 4.7e-06 | |g| 5.93 | 2.4 pairs/s
+step   500 | loss 0.725 (ema 0.653) | acc 0.75 | margin -0.049 | lr 4.7e-06 | |g| 14.29 | 2.4 pairs/s
+  >>> step 500: val loss 0.659  acc 0.59  margin +0.101
+step   510 | loss 0.556 (ema 0.618) | acc 0.75 | margin +0.416 | lr 4.6e-06 | |g| 13.92 | 2.4 pairs/s
+step   520 | loss 0.733 (ema 0.606) | acc 0.25 | margin -0.076 | lr 4.6e-06 | |g| 11.73 | 2.4 pairs/s
+step   530 | loss 0.674 (ema 0.632) | acc 0.75 | margin +0.040 | lr 4.6e-06 | |g| 17.52 | 2.4 pairs/s
+step   540 | loss 0.602 (ema 0.651) | acc 0.50 | margin +0.210 | lr 4.5e-06 | |g| 16.85 | 2.4 pairs/s
+step   550 | loss 0.703 (ema 0.643) | acc 0.25 | margin -0.019 | lr 4.5e-06 | |g| 9.04 | 2.4 pairs/s
+step   560 | loss 0.574 (ema 0.621) | acc 0.75 | margin +0.278 | lr 4.4e-06 | |g| 14.73 | 2.4 pairs/s
+step   570 | loss 0.610 (ema 0.632) | acc 0.75 | margin +0.202 | lr 4.4e-06 | |g| 13.25 | 2.4 pairs/s
+step   580 | loss 0.696 (ema 0.611) | acc 0.75 | margin +0.003 | lr 4.4e-06 | |g| 10.57 | 2.4 pairs/s
+step   590 | loss 0.732 (ema 0.653) | acc 0.50 | margin -0.061 | lr 4.3e-06 | |g| 18.78 | 2.4 pairs/s
+step   600 | loss 0.552 (ema 0.643) | acc 0.75 | margin +0.327 | lr 4.3e-06 | |g| 15.13 | 2.4 pairs/s
+  >>> step 600: val loss 0.654  acc 0.62  margin +0.120
+step   610 | loss 0.596 (ema 0.635) | acc 0.75 | margin +0.251 | lr 4.2e-06 | |g| 17.61 | 2.3 pairs/s
+step   620 | loss 0.645 (ema 0.629) | acc 0.75 | margin +0.135 | lr 4.2e-06 | |g| 20.84 | 2.3 pairs/s
+step   630 | loss 0.488 (ema 0.602) | acc 0.75 | margin +0.665 | lr 4.1e-06 | |g| 18.53 | 2.3 pairs/s
+step   640 | loss 0.741 (ema 0.638) | acc 0.25 | margin -0.045 | lr 4.1e-06 | |g| 19.49 | 2.3 pairs/s
+step   650 | loss 0.708 (ema 0.682) | acc 0.50 | margin +0.130 | lr 4.0e-06 | |g| 17.16 | 2.3 pairs/s
+step   660 | loss 0.655 (ema 0.653) | acc 0.75 | margin +0.083 | lr 4.0e-06 | |g| 15.11 | 2.3 pairs/s
+step   670 | loss 0.711 (ema 0.653) | acc 0.50 | margin -0.005 | lr 3.9e-06 | |g| 27.65 | 2.3 pairs/s
+step   680 | loss 0.646 (ema 0.632) | acc 0.50 | margin +0.112 | lr 3.9e-06 | |g| 10.21 | 2.3 pairs/s
+step   690 | loss 0.449 (ema 0.593) | acc 1.00 | margin +0.616 | lr 3.8e-06 | |g| 7.76 | 2.3 pairs/s
+step   700 | loss 0.696 (ema 0.625) | acc 0.50 | margin -0.002 | lr 3.7e-06 | |g| 19.55 | 2.3 pairs/s
+  >>> step 700: val loss 0.658  acc 0.61  margin +0.124
+step   710 | loss 0.768 (ema 0.667) | acc 0.75 | margin -0.044 | lr 3.7e-06 | |g| 19.01 | 2.3 pairs/s
+step   720 | loss 0.410 (ema 0.611) | acc 1.00 | margin +0.824 | lr 3.6e-06 | |g| 7.62 | 2.3 pairs/s
+step   730 | loss 0.619 (ema 0.624) | acc 0.75 | margin +0.230 | lr 3.6e-06 | |g| 12.73 | 2.3 pairs/s
+step   740 | loss 0.550 (ema 0.612) | acc 1.00 | margin +0.336 | lr 3.5e-06 | |g| 12.31 | 2.3 pairs/s
+step   750 | loss 0.615 (ema 0.629) | acc 0.50 | margin +0.190 | lr 3.5e-06 | |g| 12.75 | 2.3 pairs/s
+step   760 | loss 0.735 (ema 0.638) | acc 0.25 | margin -0.073 | lr 3.4e-06 | |g| 11.02 | 2.3 pairs/s
+step   770 | loss 0.702 (ema 0.658) | acc 0.50 | margin -0.013 | lr 3.3e-06 | |g| 14.36 | 2.3 pairs/s
+step   780 | loss 0.451 (ema 0.624) | acc 1.00 | margin +0.611 | lr 3.3e-06 | |g| 8.48 | 2.3 pairs/s
+step   790 | loss 0.754 (ema 0.647) | acc 0.25 | margin -0.047 | lr 3.2e-06 | |g| 18.71 | 2.3 pairs/s
+step   800 | loss 0.739 (ema 0.659) | acc 0.50 | margin -0.035 | lr 3.1e-06 | |g| 17.00 | 2.3 pairs/s
+  >>> step 800: val loss 0.656  acc 0.59  margin +0.132
+step   810 | loss 0.483 (ema 0.640) | acc 1.00 | margin +0.576 | lr 3.1e-06 | |g| 11.21 | 2.3 pairs/s
+step   820 | loss 0.690 (ema 0.637) | acc 0.25 | margin +0.032 | lr 3.0e-06 | |g| 17.24 | 2.3 pairs/s
+step   830 | loss 0.641 (ema 0.653) | acc 0.50 | margin +0.323 | lr 3.0e-06 | |g| 15.92 | 2.3 pairs/s
+step   840 | loss 0.511 (ema 0.619) | acc 1.00 | margin +0.420 | lr 2.9e-06 | |g| 12.13 | 2.3 pairs/s
+step   850 | loss 0.665 (ema 0.587) | acc 0.50 | margin +0.079 | lr 2.8e-06 | |g| 15.57 | 2.3 pairs/s
+step   860 | loss 0.669 (ema 0.607) | acc 0.50 | margin +0.127 | lr 2.8e-06 | |g| 15.72 | 2.3 pairs/s
+step   870 | loss 0.736 (ema 0.630) | acc 0.50 | margin -0.067 | lr 2.7e-06 | |g| 18.22 | 2.3 pairs/s
+step   880 | loss 0.601 (ema 0.629) | acc 0.50 | margin +0.233 | lr 2.6e-06 | |g| 14.19 | 2.3 pairs/s
+step   890 | loss 0.653 (ema 0.652) | acc 0.50 | margin +0.097 | lr 2.6e-06 | |g| 10.49 | 2.3 pairs/s
+step   900 | loss 0.542 (ema 0.611) | acc 0.75 | margin +0.376 | lr 2.5e-06 | |g| 13.04 | 2.3 pairs/s
+  >>> step 900: val loss 0.651  acc 0.60  margin +0.144
+step   910 | loss 0.579 (ema 0.575) | acc 0.50 | margin +0.331 | lr 2.4e-06 | |g| 14.55 | 2.3 pairs/s
+step   920 | loss 0.584 (ema 0.609) | acc 0.75 | margin +0.245 | lr 2.4e-06 | |g| 8.73 | 2.3 pairs/s
+step   930 | loss 0.714 (ema 0.631) | acc 0.50 | margin +0.058 | lr 2.3e-06 | |g| 22.88 | 2.3 pairs/s
+step   940 | loss 0.637 (ema 0.664) | acc 0.50 | margin +0.135 | lr 2.2e-06 | |g| 12.50 | 2.3 pairs/s
+step   950 | loss 0.674 (ema 0.652) | acc 0.25 | margin +0.055 | lr 2.2e-06 | |g| 17.32 | 2.3 pairs/s
+step   960 | loss 0.584 (ema 0.613) | acc 0.75 | margin +0.307 | lr 2.1e-06 | |g| 18.75 | 2.3 pairs/s
+step   970 | loss 0.823 (ema 0.658) | acc 0.50 | margin -0.128 | lr 2.0e-06 | |g| 23.83 | 2.3 pairs/s
+step   980 | loss 0.599 (ema 0.632) | acc 0.75 | margin +0.290 | lr 2.0e-06 | |g| 18.48 | 2.3 pairs/s
+step   990 | loss 0.521 (ema 0.601) | acc 1.00 | margin +0.402 | lr 1.9e-06 | |g| 12.98 | 2.3 pairs/s
+step  1000 | loss 0.638 (ema 0.588) | acc 0.75 | margin +0.120 | lr 1.9e-06 | |g| 10.02 | 2.3 pairs/s
+  >>> step 1000: val loss 0.646  acc 0.60  margin +0.156
+step  1010 | loss 0.616 (ema 0.615) | acc 0.50 | margin +0.172 | lr 1.8e-06 | |g| 13.76 | 2.3 pairs/s
+step  1020 | loss 0.808 (ema 0.595) | acc 0.50 | margin -0.172 | lr 1.7e-06 | |g| 16.51 | 2.3 pairs/s
+step  1030 | loss 0.781 (ema 0.615) | acc 0.25 | margin -0.139 | lr 1.7e-06 | |g| 14.97 | 2.3 pairs/s
+step  1040 | loss 0.556 (ema 0.606) | acc 0.75 | margin +0.323 | lr 1.6e-06 | |g| 11.08 | 2.3 pairs/s
+step  1050 | loss 0.646 (ema 0.619) | acc 0.50 | margin +0.102 | lr 1.5e-06 | |g| 15.28 | 2.3 pairs/s
+step  1060 | loss 0.458 (ema 0.597) | acc 0.75 | margin +0.595 | lr 1.5e-06 | |g| 11.65 | 2.3 pairs/s
+step  1070 | loss 0.621 (ema 0.599) | acc 0.75 | margin +0.172 | lr 1.4e-06 | |g| 18.31 | 2.3 pairs/s
+step  1080 | loss 0.434 (ema 0.585) | acc 1.00 | margin +0.669 | lr 1.4e-06 | |g| 9.39 | 2.3 pairs/s
+step  1090 | loss 0.594 (ema 0.611) | acc 0.75 | margin +0.302 | lr 1.3e-06 | |g| 20.04 | 2.3 pairs/s
+step  1100 | loss 0.593 (ema 0.571) | acc 0.75 | margin +0.256 | lr 1.2e-06 | |g| 11.33 | 2.3 pairs/s
+  >>> step 1100: val loss 0.648  acc 0.59  margin +0.156
+step  1110 | loss 0.549 (ema 0.582) | acc 0.75 | margin +0.363 | lr 1.2e-06 | |g| 7.87 | 2.3 pairs/s
+step  1120 | loss 0.466 (ema 0.594) | acc 1.00 | margin +0.549 | lr 1.1e-06 | |g| 11.91 | 2.3 pairs/s
+step  1130 | loss 0.612 (ema 0.611) | acc 0.75 | margin +0.257 | lr 1.1e-06 | |g| 15.67 | 2.3 pairs/s
+step  1140 | loss 0.668 (ema 0.594) | acc 0.50 | margin +0.070 | lr 1.0e-06 | |g| 13.97 | 2.3 pairs/s
+step  1150 | loss 0.579 (ema 0.652) | acc 1.00 | margin +0.250 | lr 9.8e-07 | |g| 10.94 | 2.3 pairs/s
+step  1160 | loss 0.760 (ema 0.598) | acc 0.75 | margin -0.024 | lr 9.3e-07 | |g| 23.45 | 2.3 pairs/s
+step  1170 | loss 0.806 (ema 0.627) | acc 0.50 | margin -0.166 | lr 8.8e-07 | |g| 20.29 | 2.3 pairs/s
+step  1180 | loss 0.730 (ema 0.637) | acc 0.50 | margin -0.041 | lr 8.3e-07 | |g| 15.90 | 2.3 pairs/s
+step  1190 | loss 0.613 (ema 0.648) | acc 0.50 | margin +0.452 | lr 7.8e-07 | |g| 14.84 | 2.3 pairs/s
+step  1200 | loss 0.615 (ema 0.666) | acc 0.75 | margin +0.196 | lr 7.3e-07 | |g| 20.68 | 2.3 pairs/s
+  >>> step 1200: val loss 0.646  acc 0.59  margin +0.160
+step  1210 | loss 0.642 (ema 0.600) | acc 0.50 | margin +0.230 | lr 6.9e-07 | |g| 15.69 | 2.2 pairs/s
+step  1220 | loss 0.610 (ema 0.620) | acc 0.75 | margin +0.269 | lr 6.4e-07 | |g| 13.69 | 2.2 pairs/s
+step  1230 | loss 0.730 (ema 0.643) | acc 0.50 | margin -0.047 | lr 6.0e-07 | |g| 14.45 | 2.2 pairs/s
+step  1240 | loss 0.571 (ema 0.642) | acc 0.75 | margin +0.317 | lr 5.6e-07 | |g| 7.69 | 2.2 pairs/s
+step  1250 | loss 0.667 (ema 0.627) | acc 0.50 | margin +0.088 | lr 5.2e-07 | |g| 11.15 | 2.2 pairs/s
+step  1260 | loss 0.715 (ema 0.634) | acc 0.50 | margin +0.005 | lr 4.8e-07 | |g| 22.17 | 2.2 pairs/s
+step  1270 | loss 0.609 (ema 0.606) | acc 0.50 | margin +0.384 | lr 4.4e-07 | |g| 14.28 | 2.2 pairs/s
+step  1280 | loss 0.543 (ema 0.596) | acc 0.75 | margin +0.416 | lr 4.0e-07 | |g| 17.88 | 2.2 pairs/s
+step  1290 | loss 0.687 (ema 0.675) | acc 0.50 | margin +0.014 | lr 3.7e-07 | |g| 18.48 | 2.2 pairs/s
+step  1300 | loss 0.569 (ema 0.662) | acc 0.75 | margin +0.305 | lr 3.3e-07 | |g| 10.65 | 2.2 pairs/s
+  >>> step 1300: val loss 0.647  acc 0.57  margin +0.160
+step  1310 | loss 0.971 (ema 0.671) | acc 0.25 | margin -0.379 | lr 3.0e-07 | |g| 25.82 | 2.2 pairs/s
+step  1320 | loss 0.517 (ema 0.598) | acc 0.75 | margin +0.452 | lr 2.7e-07 | |g| 17.24 | 2.2 pairs/s
+step  1330 | loss 0.831 (ema 0.671) | acc 0.25 | margin -0.188 | lr 2.4e-07 | |g| 15.54 | 2.2 pairs/s
+step  1340 | loss 0.482 (ema 0.586) | acc 1.00 | margin +0.534 | lr 2.2e-07 | |g| 12.85 | 2.2 pairs/s
+step  1350 | loss 0.695 (ema 0.630) | acc 0.50 | margin +0.003 | lr 1.9e-07 | |g| 16.33 | 2.2 pairs/s
+step  1360 | loss 0.482 (ema 0.584) | acc 0.75 | margin +0.557 | lr 1.7e-07 | |g| 11.18 | 2.2 pairs/s
+step  1370 | loss 0.565 (ema 0.592) | acc 0.75 | margin +0.307 | lr 1.4e-07 | |g| 13.63 | 2.2 pairs/s
+step  1380 | loss 0.490 (ema 0.604) | acc 0.75 | margin +0.505 | lr 1.2e-07 | |g| 12.97 | 2.2 pairs/s
+step  1390 | loss 0.630 (ema 0.588) | acc 0.50 | margin +0.191 | lr 1.0e-07 | |g| 11.69 | 2.2 pairs/s
+step  1400 | loss 0.627 (ema 0.589) | acc 0.75 | margin +0.249 | lr 8.5e-08 | |g| 15.26 | 2.2 pairs/s
+  >>> step 1400: val loss 0.647  acc 0.59  margin +0.160
+step  1410 | loss 0.490 (ema 0.598) | acc 0.75 | margin +0.495 | lr 6.9e-08 | |g| 12.65 | 2.2 pairs/s
+step  1420 | loss 0.688 (ema 0.658) | acc 0.75 | margin +0.033 | lr 5.5e-08 | |g| 20.00 | 2.2 pairs/s
+step  1430 | loss 0.531 (ema 0.628) | acc 0.75 | margin +0.415 | lr 4.2e-08 | |g| 9.79 | 2.2 pairs/s
+step  1440 | loss 0.704 (ema 0.612) | acc 0.50 | margin -0.007 | lr 3.1e-08 | |g| 17.47 | 2.2 pairs/s
+step  1450 | loss 0.583 (ema 0.620) | acc 0.75 | margin +0.261 | lr 2.1e-08 | |g| 13.46 | 2.2 pairs/s
+step  1460 | loss 0.532 (ema 0.633) | acc 0.75 | margin +0.393 | lr 1.4e-08 | |g| 11.16 | 2.2 pairs/s
+step  1470 | loss 0.517 (ema 0.648) | acc 1.00 | margin +0.495 | lr 7.7e-09 | |g| 12.26 | 2.2 pairs/s
+step  1480 | loss 0.704 (ema 0.634) | acc 0.25 | margin +0.005 | lr 3.4e-09 | |g| 10.20 | 2.2 pairs/s
+step  1490 | loss 0.536 (ema 0.624) | acc 0.75 | margin +0.418 | lr 8.6e-10 | |g| 14.26 | 2.2 pairs/s
+
+done. val loss 0.647  preference accuracy 0.59  margin +0.160
+-> checkpoints/135m-dpo-0921-1805/last

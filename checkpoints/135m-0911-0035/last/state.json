@@ -1,0 +1,17 @@
+{
+  "step": 12000,
+  "preset": "135m",
+  "val_loss": 3.534769296646118,
+  "train_args": {
+    "peak_lr": 0.003,
+    "warmup": 300,
+    "decay_frac": 0.2,
+    "steps": 12000,
+    "seq_len": 1024,
+    "batch_size": 32,
+    "weight_decay": 0.1,
+    "grad_clip": 1.0,
+    "min_lr_frac": 0.0,
+    "grad_accum": 1
+  }
+}
