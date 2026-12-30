@@ -52,6 +52,7 @@ def main() -> None:
                      help="required for humaneval: executes model-generated code locally (unsandboxed subprocess)")
     args = ap.parse_args()
 
+    mx.set_cache_limit(2 * 1024**3)  # variable-length scoring: keep the allocator cache from growing into swap
     st = json.loads((args.ckpt / "state.json").read_text())
     tok = BPETokenizer()
     tok.load(str(args.tokenizer))

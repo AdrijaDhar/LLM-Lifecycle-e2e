@@ -10,7 +10,7 @@ every stage measured, every checkpoint real.
 ## Results
 
 Standardized eval ([lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness),
-5-shot, not our own eval code; ARC and HellaSwag on full test sets, GSM8K on a 200-example subset):
+5-shot, not our own eval code; ARC and HellaSwag on full test sets; GSM8K and MMLU on subsets):
 
 | Task | Forge 135M (1.6B tokens, one Mac) | nanochat d20 (11.2B tokens, 8×H100) |
 |---|---|---|
@@ -18,11 +18,29 @@ Standardized eval ([lm-evaluation-harness](https://github.com/EleutherAI/lm-eval
 | ARC-Challenge (norm) | 0.2415 | 0.2807 |
 | HellaSwag (norm) | 0.2849 | — |
 | GSM8K (base model, 5-shot, 200-example subset) | 1.5% | — |
+| MMLU (5-shot, 50 questions/subject) | 23.7% (chance = 25%) | — |
+| HumanEval (0-shot pass@1) | 0.0% (0/164) | — |
 
 ARC-Easy beats a reference model trained on 7× more data across an 8×H100
 node. ARC-Challenge and HellaSwag land where a 125M model at this data scale
 honestly should — both outcomes are the real result, not just the flattering
 one.
+
+Same protocol across pipeline stages (plain 5-shot, no chat template; fixed
+first-500 / first-200 subsets, so absolute values differ from the table above;
+± is one standard error):
+
+| Stage | ARC-E | ARC-C (norm) | HellaSwag (norm) | GSM8K |
+|---|---|---|---|---|
+| Base | 0.448 ± 0.022 | 0.232 ± 0.019 | 0.382 ± 0.022 | 1.5% ± 0.9 |
+| + SFT | 0.468 ± 0.022 | 0.242 ± 0.019 | 0.372 ± 0.022 | 1.0% ± 0.7 |
+| + DPO | 0.466 ± 0.022 | 0.238 ± 0.019 | 0.370 ± 0.022 | 1.0% ± 0.7 |
+| + GRPO | 0.472 ± 0.022 | 0.240 ± 0.019 | 0.374 ± 0.022 | 3.0% ± 1.2 |
+
+Post-training doesn't move these benchmarks outside the noise: it changes how
+the model behaves (chat format, preferences, GSM8K answer format), not what
+it knows. The GRPO GSM8K gain is 3 (base) vs. 6 (GRPO) correct out of 200 — suggestive, not
+significant.
 
 ## How it was built
 

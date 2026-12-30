@@ -48,16 +48,21 @@ class ForgeLM(LM):
             ids = ctx_ids + cont_ids
 
         x = mx.array(ids[:-1])[None]
-        logits = self.model(x)[0].astype(mx.float32)
-        logp = nn.log_softmax(logits, axis=-1)
-
         start = len(ctx_ids) - 1
         n = len(cont_ids)
-        window = logp[start : start + n, :]
+        # Only the continuation positions are scored: take the log-softmax over
+        # that window alone, not all (<=max_length x vocab) fp32 positions.
+        logits = self.model(x)[0][start : start + n, :].astype(mx.float32)
+        window = nn.log_softmax(logits, axis=-1)
         idx = mx.array(cont_ids)
         chosen = window[mx.arange(n), idx]
         is_greedy = bool(mx.all(mx.argmax(window, axis=-1) == idx))
         mx.eval(chosen, is_greedy)
+        # Every call has a different sequence length, so MLX's allocator cache
+        # would otherwise keep one buffer set per shape and grow into swap.
+        self._calls = getattr(self, "_calls", 0) + 1
+        if self._calls % 200 == 0:
+            mx.clear_cache()
         return float(mx.sum(chosen)), is_greedy
 
     def loglikelihood(self, requests: list) -> list[tuple[float, bool]]:
